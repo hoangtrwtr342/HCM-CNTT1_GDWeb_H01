@@ -314,3 +314,89 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card {
+  flex-basis: 100%;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.stats {
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stats {
+    flex-direction: row;
+  }
+
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 23%;
+  }
+}
+/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
+
+/* Quy tắc gốc cho điện thoại (< 768px) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+}
+
+.stats {
+  flex-direction: column;
+}
+
+.card {
+  flex-basis: 100%;
+}
+
+/* Màn hình từ 768px trở lên (Tablet) */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stats {
+    flex-direction: row;
+  }
+
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+/* Màn hình từ 1024px trở lên (Desktop) */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 23%;
+  }
+}
+  
